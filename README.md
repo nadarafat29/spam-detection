@@ -3,7 +3,7 @@
 Classifies SMS messages as spam or ham using TF-IDF and Multinomial Naive Bayes, with a Streamlit interface.
 
 ## Demo
-Not deployed yet.
+https://spam-detection-yxjrlwdsryqmn3nezpk6tn.streamlit.app/
 
 ## Run locally
 ```bash
